@@ -92,7 +92,7 @@ namespace Marnop3DViewer
 			return b;
 		}
 
-		public static Bitmap drawObjectSolid(Object3D obj, Bitmap b, Vertex l, Color a, Color d, Color e,int fill, double [,]zbuffer)
+		public static Bitmap drawObjectSolid(Object3D obj, Bitmap b, Vertex l, Color a, Color d, Color e, int fill, double [,]zbuffer)
 		{
 			BitmapData bdma = b.LockBits(new Rectangle(0, 0, b.Width, b.Height),
 				ImageLockMode.ReadWrite, PixelFormat.Format24bppRgb);
@@ -103,7 +103,6 @@ namespace Marnop3DViewer
 			double[] ergb = new double[] { e.R * 0.5 / 255, e.G * 0.5 / 255, e.B * 0.6 / 255 };
 
 			Vertex h;
-			double ln, hn;
 			double n = Math.Sqrt(Math.Pow(l.getX(), 2) + Math.Pow(l.getX(), 2) + Math.Pow(l.getZ(), 2));
 
 			l.setX(l.getX() / n);

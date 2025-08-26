@@ -17,7 +17,7 @@ namespace Marnop3DViewer
 		private int mousex, mousey;
 		private int x1, y1, x2, y2, lx1, ly1,lx2, ly2;
 		private bool dragging, shift, ctrl;
-		private String fill;
+		private int fill;
 		private Color ambiente, difusa, especular;
 		private Object3D actobj;
 		private double[,] zbuffer;
@@ -27,7 +27,7 @@ namespace Marnop3DViewer
 			InitializeComponent();
 			shift = false;
 			ctrl = false;
-			fill = "Flat";
+			fill = 1;
 			pbAmbiente.BackColor = Color.FromArgb(255, 0, 0, 255);
 			pbDifusa.BackColor = Color.FromArgb(255, 0, 128, 255);
 			pbEspecular.BackColor = Color.FromArgb(255, 255, 255, 255);
@@ -266,7 +266,7 @@ namespace Marnop3DViewer
 
 		private void cbPreenchimento_SelectedIndexChanged(object sender, EventArgs e)
 		{
-			fill = cbPreenchimento.Text;
+			fill = Int32.Parse(cbPreenchimento.Text);
 		}
 
         private void lambiente_Click(object sender, EventArgs e)

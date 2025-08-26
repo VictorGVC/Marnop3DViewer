@@ -26,7 +26,7 @@ namespace Marnop3DViewer
 					{
 						b.SetPixel((int)Math.Round(x), (int)Math.Round(y), color);
 					}
-					catch (Exception e) { }
+					catch (Exception) { }
 			}
 
 			return b;
