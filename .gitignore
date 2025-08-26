@@ -1,0 +1,67 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+[xX]64/
+[xX]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Publish outputs
+**/app.publish/
+**/publish/
+
+# Logs / caches
+*.log
+*.tlog
+*.cache
+*.ilk
+*.idb
+*.pdb
+*.opendb
+*.VC.db
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+
+# Rider/VS Code (optional, safe)
+.idea/
+.vscode/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Others
+*.dbmdl
+*.jfm
+*.lastbuildstate
+*.psess
+*.vsp
+*.psess
+*.vspx
+*.coverage
+*.coveragexml
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary
+*.tmp
+*.temp
+~$*
+
+# MSBuild file lists
+**/*.FileListAbsolute.txt
